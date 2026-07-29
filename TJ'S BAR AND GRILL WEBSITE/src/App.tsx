@@ -123,7 +123,7 @@ function PhotoPlaceholder({ label, className }: { label?: string; className?: st
   return (
     <div className={`photo-placeholder ${className ?? ''}`}>
       <div className="photo-placeholder-inner">
-        <span className="photo-placeholder-icon">📷</span>
+        <span className="photo-placeholder-icon">TJ'S PHOTO</span>
         <span className="photo-placeholder-text">Add Picture Here</span>
         {label && <span className="photo-placeholder-label">{label}</span>}
       </div>
